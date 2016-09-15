@@ -51,3 +51,6 @@ Nun müssen die Änderungen in den Hauptzweig eingewebt, "gemerged" werden.
 - "Create pull request" anklicken
 10. die Änderungen können nun von einem anderen team-member geprüft und in den master branch gemerged werden. ("Merge Pull request")
 
+# Issues / Bugs
+
+Wird ein Fehler oder ein Problem entdeckt, sollte er unter dem Reiter "Issues" der Github Oberfläche eingetragen werden. Dies erzeugt automatisch eine Karte im Trello - Board.
