@@ -1,4 +1,4 @@
-## Begriffe
+# Begriffe
 **repo** - git repository, der Git-Eintrag in dem Unsere Arbeiten gespeichert werden
 
 **branch** - Verzweigung des source codes. Änderungen die auf einem Branch gemacht werden, haben zunächst nur auf diesem "Zweig" Auswirkungen
