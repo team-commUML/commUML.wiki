@@ -29,10 +29,8 @@ zum Beispiel `git branch glitzerne-klassendiagramme` für ein neues feature
 oder
 `git branch issue-#1` wenn ihr ein issue aus git hub behebt
 oder auch `git branch neue-bibliothek-test` wenn eine Bibliothek getestet wird oder so.
-
 Wichtig ist dass durch den Namen deutlich wird woran gearbeitet wird
 3. wechseln auf den neu erstellten branch
-
 `git checkout <branchname>`
 4. Bearbeiten des sourcecodes, hinzufügen der Dateien...
 5. Hinzufügen der Änderungen zu git
@@ -41,7 +39,6 @@ Wichtig ist dass durch den Namen deutlich wird woran gearbeitet wird
 `git commit -m "<commit-nachricht>"`
 Die Commit - Nachricht sollte ein kurzer Text sein, in dem Ihr kurz erklärt was ihr gemacht habt.
 7. `git push origin <branchname>` 
-
 Dies lädt eure Änderungen in Github hoch, erstmal nur in den von euch erstellten branch.
 Nun müssen die Änderungen in den Hauptzweig eingewebt, "gemerged" werden.
 8. Ziehen der Trello - Karten in "Review"
