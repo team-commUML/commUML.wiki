@@ -1,17 +1,17 @@
 ## Begriffe
-repo - git repository, der Git-Eintrag in dem Unsere Arbeiten gespeichert werden
+**repo** - git repository, der Git-Eintrag in dem Unsere Arbeiten gespeichert werden
 
-branch - Verzweigung des source codes. Änderungen die auf einem Branch gemacht werden, haben zunächst nur auf diesem "Zweig" Auswirkungen
+**branch** - Verzweigung des source codes. Änderungen die auf einem Branch gemacht werden, haben zunächst nur auf diesem "Zweig" Auswirkungen
 
-master branch - Der Hauptzweig des repos. Hier sollten nur lauffähige Stände reinkommen.
+**master branch** - Der Hauptzweig des repos. Hier sollten nur lauffähige Stände reinkommen.
 
-merge - das zusammenführen zweier zweige
+**merge** - das zusammenführen zweier zweige
 
-pull request - die Anfrage zum merge in den master branch
+**pull request** - die Anfrage zum merge in den master branch
 
-code review - das prüfen auf Sauberkeit, Verbesserungsmöglichkeiten und Korrektheit des codes durch ein Teammitglied
+**code review** - das prüfen auf Sauberkeit, Verbesserungsmöglichkeiten und Korrektheit des codes durch ein Teammitglied
 
-commit - Der Aktuelle arbeitsstand wird als "Wiederherstellungspunkt" markiert. Zu dem könnt ihr jederzeit zurück springen, und man kann genau sehen, was bei jedem commit gemacht wurde.
+**commit** - Der Aktuelle arbeitsstand wird als "Wiederherstellungspunkt" markiert. Zu dem könnt ihr jederzeit zurück springen, und man kann genau sehen, was bei jedem commit gemacht wurde.
 
 
 Um eine Kopie des repos zu erhalten:
@@ -24,7 +24,7 @@ Ein Arbeitsablauf sollte demnach wie folgt aussehen:
 
 1. Ziehen der Tasks in trello in die Spalte "Doing" (**wichtig**, damit nicht doppelt an irgendwas gearbeitet wird)
 2. Erstellen eines branches mit einem deskriptiven namen
-git branch <branchname>
+`git branch <branchname>`
 zum Beispiel `git branch glitzerne-klassendiagramme` für ein neues feature
 oder
 `git branch issue-#1` wenn ihr ein issue aus git hub behebt
