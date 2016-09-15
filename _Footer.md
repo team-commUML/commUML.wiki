@@ -1,1 +1,1 @@
-Software Engineering II  Wintersemester 2016/17
+Software Engineering II  |  Wintersemester 2016/17
