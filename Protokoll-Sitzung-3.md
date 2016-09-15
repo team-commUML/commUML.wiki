@@ -1,4 +1,3 @@
-# **Protokoll Sitzung 3**
 15.09.2016
 
 Anwesend: Falco, Caro, Alena
