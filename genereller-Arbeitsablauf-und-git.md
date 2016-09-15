@@ -1,10 +1,16 @@
 ## Begriffe
 repo - git repository, der Git-Eintrag in dem Unsere Arbeiten gespeichert werden
+
 branch - Verzweigung des source codes. Änderungen die auf einem Branch gemacht werden, haben zunächst nur auf diesem "Zweig" Auswirkungen
+
 master branch - Der Hauptzweig des repos. Hier sollten nur lauffähige Stände reinkommen.
+
 merge - das zusammenführen zweier zweige
+
 pull request - die Anfrage zum merge in den master branch
+
 code review - das prüfen auf Sauberkeit, Verbesserungsmöglichkeiten und Korrektheit des codes durch ein Teammitglied
+
 commit - Der Aktuelle arbeitsstand wird als "Wiederherstellungspunkt" markiert. Zu dem könnt ihr jederzeit zurück springen, und man kann genau sehen, was bei jedem commit gemacht wurde.
 
 
