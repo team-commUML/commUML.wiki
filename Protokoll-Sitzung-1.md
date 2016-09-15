@@ -1,4 +1,4 @@
-24.05.16
+24.05.2016
 
 Anwesend: Finn Meyer, Falco Winkler, Philipp Goemann, Lukas Reinkemeier, Alena Störmer
 
