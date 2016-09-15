@@ -17,7 +17,7 @@
 Um eine Kopie des repos zu erhalten:
 
 `git clone https://github.com/team-commUML/commUML.git`
-
+# Arbeitsablauf
 Wir haben uns für **feature based branching** entschieden.
 
 Ein Arbeitsablauf sollte demnach wie folgt aussehen:
