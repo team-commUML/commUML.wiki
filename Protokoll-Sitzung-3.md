@@ -7,7 +7,7 @@ Anwesend: Falco, Caro, Alena
 * Alle müssen ab jetzt regelmäßig Mails/Slack lesen
 * Falco hat Ablauf des Meetings vorbereitet
 
-###2.	Team Values Brainstorm
+###2.	[Team Values](https://github.com/team-commUML/commUML/wiki/Team-Values) Brainstorm
 Vorschläge (alphabetisch geordnet):
 * Eigeninitiative
 * Kritikfähigkeit
@@ -25,7 +25,7 @@ Davon ausgewählt als unsere Core Values:
 * Offene Kommunikation
 * Zuverlässigkeit
 
-###3.	Team Slogan / Product Slogan Brainstorm
+###3.	[Team Slogan](https://github.com/team-commUML/commUML/wiki/Team-Slogan) / Product Slogan Brainstorm
 „Wir entwickeln ein einfach zu bedienendes, leichtgewichtiges Multiuser-UML-Tool“
 
 ###4.	SCRUM
