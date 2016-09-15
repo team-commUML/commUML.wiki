@@ -43,6 +43,8 @@ Dies lädt eure Änderungen in Github hoch, erstmal nur in den von euch erstellt
 Nun müssen die Änderungen in den Hauptzweig eingewebt, "gemerged" werden.
 8. Ziehen der Trello - Karten in "Review"
 9. Erstellen eines pull requests
+
+
 - in der git-Weboberfläche auf den von euch erstellten Branch klicken
 - auf "pull request" klicken
 - Titel und Beschreibung für den pull request eingeben
