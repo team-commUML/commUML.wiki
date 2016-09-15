@@ -1,0 +1,1 @@
+#Der in Sitzung 3 festgelegte Teamslogan
