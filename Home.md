@@ -1,5 +1,6 @@
 # **Protokoll Sitzung 3**
 15.09.2016
+
 Anwesend: Falco, Caro, Alena
 ### 1.	Organisatorisches
 * Mangelnde Rückmeldung für das Treffen/Fehlende Absagen
