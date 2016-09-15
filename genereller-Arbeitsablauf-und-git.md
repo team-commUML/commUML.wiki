@@ -27,7 +27,6 @@ Ein Arbeitsablauf sollte demnach wie folgt aussehen:
 `git branch <branchname>`
 zum Beispiel `git branch glitzerne-klassendiagramme` für ein neues feature
 oder
-
 `git branch issue-#1` wenn ihr ein issue aus git hub behebt
 oder auch `git branch neue-bibliothek-test` wenn eine Bibliothek getestet wird oder so.
 
