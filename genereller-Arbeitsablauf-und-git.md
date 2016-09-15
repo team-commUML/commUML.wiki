@@ -42,10 +42,10 @@ Die Commit - Nachricht sollte ein kurzer Text sein, in dem Ihr kurz erklärt was
 Dies lädt eure Änderungen in Github hoch, erstmal nur in den von euch erstellten branch.
 Nun müssen die Änderungen in den Hauptzweig eingewebt, "gemerged" werden.
 8. Ziehen der Trello - Karten in "Review"
-8. Erstellen eines pull requests
-* in der git-Weboberfläche auf den von euch erstellten Branch klicken
-* auf "pull request" klicken
-* Titel und Beschreibung für den pull request eingeben
-* "Create pull request" anklicken
+9. Erstellen eines pull requests
+- in der git-Weboberfläche auf den von euch erstellten Branch klicken
+- auf "pull request" klicken
+- Titel und Beschreibung für den pull request eingeben
+- "Create pull request" anklicken
 10. die Änderungen können nun von einem anderen team-member geprüft und in den master branch gemerged werden. ("Merge Pull request")
 
