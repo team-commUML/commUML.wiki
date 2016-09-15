@@ -6,6 +6,7 @@ Anwesend: Falco, Caro, Alena
 * WhatsApp Gruppe eröffnet
 * Alle müssen ab jetzt regelmäßig Mails/Slack lesen
 * Falco hat Ablauf des Meetings vorbereitet
+* Caro löst Lukas als Scrum Master ab
 
 ###2.	[Team Values](https://github.com/team-commUML/commUML/wiki/Team-Values) Brainstorm
 Vorschläge (alphabetisch geordnet):
