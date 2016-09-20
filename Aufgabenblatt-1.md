@@ -1,0 +1,71 @@
+## Aufgabe 1
+_Stellen Sie sich bitte gegenseitig im Team vor. Erstellen Sie eine Liste der Teammitglieder,
+die alle relevanten Informationen enthält und an jedes Teammitglied (und an mich :))
+verteilt wird. Abzugeben ist die Liste!_
+
+* Alena Störmer | 01578/6881987 | alena.stoermer@haw-hamburg.de | Qualitätsbeauftragte
+
+
+
+## Aufgabe 2
+_Erstellen Sie einen Projektplan. Was muss noch gemacht werden, wer macht es bis
+wann? Beschreiben Sie ihr Vorgehensmodell. Beschreiben Sie die vergebenen Rollen
+(mindestens Projektleiter, Chefdesigner (fachlich, technisch), Qualitätsbeauftragter,
+Infrastrukturverantwortlicher).
+Abzugeben ist der Plan und eine Beschreibung des Vorgehensmodells (Bezeichnung
+eines Standardmodells oder sonst detaillierte Beschreibung)._
+
+###Projektplan
+* nil
+
+###Rollen
+* Qualitätsbeauftragte: Der Qualitätsbeauftragte ist verantwortlich für die Durchführung der verschiedenen Maßnahmen zur Qualitätssicherung. Umfang und Art dieser Maßnahmen werden zu Anfang im Team abgestimmt. Dies sind üblicherweise Reviews aller wichtigen Projektdokumente (z.B. Lastenheft, Entwurfsdokumente, Sourcecode) sowie verschiedene Teststufen (Entwicklertest, Integrationstest, Systemtest). Zur Durchführung dieser Maßnahmen gehört zwingend die Vorbereitung und nachvollziehbare Dokumentation der Ergebnisse. Sämtliche Q-Aktivitäten sind im Projektplan vorzusehen und deren gewissenhafte Ausführung zu überwachen. [Quelle](https://wiki.rz.hochschule-trier.de/index.php/Durchführung_eines_Softwareprojekts#Qualit.C3.A4tsbeauftragter)
+
+###Vorgehensmodell
+* Scrum: Standardmodell mit der Abwandlung, dass unsere Daily Scrums stattdessen wöchentlich stattfinden, und dafür zu jedem Zeitpunkt Probleme über Slack und Trello kommuniziert werden. Dies hat den Grund, dass wir nicht Vollzeit an der Aufgabenstellung arbeiten, wie sonst bei Scrum üblich.
+
+## Aufgabe 3
+_Erstellen Sie (sofern noch nicht vorliegend) einen ersten Prototypen Ihres Systems.
+Abzugeben ist ein elektronischer Zugriff auf das System (URL für ein apk oder so)_
+
+## Aufgabe 4
+_Erstellen Sie bitte einen Statusberichts Ihres Projekts. Er sollte folgende Informationen enthalten:_
+
+_„SEP2“, Projektname, aktuelles Datum und Version_
+
+_Ampel als Statusdarstellung des Gesamtprojektzustands (Rot oder Gelb oder Grün)_
+
+_Alle Auslieferungsgegenstände (was geben sie am Ende ab?) und jeweils einen Status_
+ _(z.B. "Nicht begonnen", "Fertig", "Begonnen")_
+
+_Qualitätsdarstellung: Wie sieht es mit der Qualität aus (Zustand)?_
+
+_Probleme (sofern vorhanden):Teamprobleme, Planverzögerungen, sonstiges_
+
+_Risiken des Projekts_
+
+_Abzugeben ist ein Dokument (pdf oder doc oder dvi oder odf oder so)._
+_Zippen Sie bitte alle Dokumente aus den Aufgaben 1-4 (nicht rar, arj oder sonstiges,_
+_zippen!) und laden die .zip-Datei in emil vor dem zugehörigen Praktikumstermin hoch._
+
+
+###Ampel
+* Grün
+
+###Auslieferungsgegenstände
+* Quelltext
+* URL
+* Anleitung
+* Dokumentation
+
+###Qualitätsdarstellung
+* Top!
+
+###Probleme
+* Keine!
+
+###Risikien
+* Aufwand falsch eingeschätzt
+* Nicht rechtzeitig fertig
+* Schlechte Kommunikation
+
