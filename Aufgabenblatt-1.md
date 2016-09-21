@@ -30,19 +30,13 @@ Abzugeben ist ein elektronischer Zugriff auf das System (URL für ein apk oder s
 
 ## Aufgabe 4
 _Erstellen Sie bitte einen Statusberichts Ihres Projekts. Er sollte folgende Informationen enthalten:_
-
-_„SEP2“, Projektname, aktuelles Datum und Version_
-
-_Ampel als Statusdarstellung des Gesamtprojektzustands (Rot oder Gelb oder Grün)_
-
-_Alle Auslieferungsgegenstände (was geben sie am Ende ab?) und jeweils einen Status_
+* _„SEP2“, Projektname, aktuelles Datum und Version_
+* _Ampel als Statusdarstellung des Gesamtprojektzustands (Rot oder Gelb oder Grün)_
+* _Alle Auslieferungsgegenstände (was geben sie am Ende ab?) und jeweils einen Status_
  _(z.B. "Nicht begonnen", "Fertig", "Begonnen")_
-
-_Qualitätsdarstellung: Wie sieht es mit der Qualität aus (Zustand)?_
-
-_Probleme (sofern vorhanden):Teamprobleme, Planverzögerungen, sonstiges_
-
-_Risiken des Projekts_
+* _Qualitätsdarstellung: Wie sieht es mit der Qualität aus (Zustand)?_
+* _Probleme (sofern vorhanden):Teamprobleme, Planverzögerungen, sonstiges_
+* _Risiken des Projekts_
 
 _Abzugeben ist ein Dokument (pdf oder doc oder dvi oder odf oder so)._
 _Zippen Sie bitte alle Dokumente aus den Aufgaben 1-4 (nicht rar, arj oder sonstiges,_
