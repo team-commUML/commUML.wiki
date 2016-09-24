@@ -20,9 +20,9 @@ _JointJS is a JavaScript diagramming library. It can be used to create either st
 * Kostenlose Open Source Library, muss aber zum Teil mit Rappid erweitert werden. UML scheint in JointJS enthalten zu sein
 
 ###Links JointJS
-[Homepage](http://jointjs.com/opensource)
+* [Homepage](http://jointjs.com/opensource)
 
-[Demo](http://resources.jointjs.com/demos/umlcd)
+* [Demo](http://resources.jointjs.com/demos/umlcd)
 
 ##Alternativen
 http://modeling-languages.com/javascript-drawing-libraries-diagrams/
