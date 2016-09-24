@@ -1,5 +1,3 @@
-# Grundlagen Webentwicklung
-
 ## Webanwendungen
 Webanwendungen sind grundsätzlich Applikationen für Netzwerke (Internet, Intranet, ...).
 Hierbei dient ein Browser als Benutzerschnittstelle, während die Verarbeitung zum größten Teil auf einem Server stattfindet.
