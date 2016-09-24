@@ -12,6 +12,7 @@ Das Wiki des CommUML Projekts
 
 ### Arbeitsabläufe
 * [Git und genereller Arbeitsablauf](https://github.com/team-commUML/commUML/wiki/Git-und-genereller-Arbeitsablauf)
+* [Praktikumssitzungen SE2](https://github.com/team-commUML/commUML/wiki/Praktikumssitzungen-SE2)
 
 ### Wissen
 * [Grundlagen Webentwicklung](https://github.com/team-commUML/commUML/wiki/Grundlagen-Webentwicklung)
