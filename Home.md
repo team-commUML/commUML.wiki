@@ -13,6 +13,9 @@ Das Wiki des CommUML Projekts
 ### Arbeitsabläufe
 * [Git und genereller Arbeitsablauf](https://github.com/team-commUML/commUML/wiki/Git-und-genereller-Arbeitsablauf)
 
+### Wissen
+* [https://github.com/team-commUML/commUML/wiki/Grundlagen-Webentwicklung](Grundlagen Webentwicklung)
+
 ### Team
 * [Team Slogan](https://github.com/team-commUML/commUML/wiki/Team-Slogan)
 * [Team Values](https://github.com/team-commUML/commUML/wiki/Team-Values)
