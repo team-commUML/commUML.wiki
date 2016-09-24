@@ -7,4 +7,8 @@ Der Browser kommuniziert mit dem Server über Requests, wie zum Beispiel http- o
 
 ![](https://img1.picload.org/image/rdrpgwgr/clientserver.png)
 
-## Web Requests
+## Requests
+
+## REST Schnittstelle
+
+## WebSocket
