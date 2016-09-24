@@ -21,7 +21,6 @@ _JointJS is a JavaScript diagramming library. It can be used to create either st
 
 ###Links JointJS
 * [Homepage](http://jointjs.com/opensource)
-
 * [Demo](http://resources.jointjs.com/demos/umlcd)
 
 ##Alternativen
