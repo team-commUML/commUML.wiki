@@ -4,7 +4,7 @@ die alle relevanten Informationen enthält und an jedes Teammitglied (und an mic
 verteilt wird. Abzugeben ist die Liste!_
 
 * Alena Störmer | 01578/6881987 | alena.stoermer@haw-hamburg.de | Qualitätsbeauftragte
-
+* Carolin Dohmen | 01785803011 | carolin.dohmen@haw-hamburg.de | Technisches Design (Softwarearchitektur)
 
 
 ## Aufgabe 2
@@ -20,6 +20,9 @@ eines Standardmodells oder sonst detaillierte Beschreibung)._
 
 ###Rollen
 * Qualitätsbeauftragte: Der Qualitätsbeauftragte ist verantwortlich für die Durchführung der verschiedenen Maßnahmen zur Qualitätssicherung. Umfang und Art dieser Maßnahmen werden zu Anfang im Team abgestimmt. Dies sind üblicherweise Reviews aller wichtigen Projektdokumente (z.B. Lastenheft, Entwurfsdokumente, Sourcecode) sowie verschiedene Teststufen (Entwicklertest, Integrationstest, Systemtest). Zur Durchführung dieser Maßnahmen gehört zwingend die Vorbereitung und nachvollziehbare Dokumentation der Ergebnisse. Sämtliche Q-Aktivitäten sind im Projektplan vorzusehen und deren gewissenhafte Ausführung zu überwachen. [Quelle](https://wiki.rz.hochschule-trier.de/index.php/Durchführung_eines_Softwareprojekts#Qualit.C3.A4tsbeauftragter)
+
+*Softwarearchitekt (Technisches Design): Ein Softwarearchitekt entwirft den Aufbau von Softwaresystemen und trifft grundlegende Entscheidungen über das Zusammenspiel ihrer diversen Komponenten.
+Ein Softwarearchitekt betrachtet das Softwaresystem von einer abstrakteren Ebene als ein Programmierer, welcher mit der Implementation des vom Architekten erstellten Entwurfs betraut ist. Je nach Team können die Rollen des Softwarearchitekten und des Programmierers von verschiedenen oder auch von denselben Personen wahrgenommen werden. [Quelle](https://de.wikipedia.org/wiki/Softwarearchitekt)
 
 ###Vorgehensmodell
 * Scrum: Standardmodell mit der Abwandlung, dass unsere Daily Scrums stattdessen wöchentlich stattfinden, und dafür zu jedem Zeitpunkt Probleme über Slack und Trello kommuniziert werden. Dies hat den Grund, dass wir nicht Vollzeit an der Aufgabenstellung arbeiten, wie sonst bei Scrum üblich.
@@ -62,4 +65,3 @@ _zippen!) und laden die .zip-Datei in emil vor dem zugehörigen Praktikumstermin
 * Aufwand falsch eingeschätzt
 * Nicht rechtzeitig fertig
 * Schlechte Kommunikation
-
