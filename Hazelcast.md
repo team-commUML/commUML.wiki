@@ -19,7 +19,7 @@ Hazelcast hat eine .war file die wir auf unserem tomcat-Server spielen können, 
 In Java wird einfach die Hazelcast .jar (um die 5MB) hinzugefügt und schon kann man die Hazelcast APIs nutzen.
 
 ## 3.Quellen
-[Getting Started](https://hazelcast.org/getting-started/)  
+[Hazelcast - Getting Started](https://hazelcast.org/getting-started/)  
 [Was ist ein IMDG?](http://whatis.techtarget.com/definition/in-memory-data-grid)  
 [Hazelcast Persistenz erklärt](https://www.packtpub.com/books/content/what-hazelcast)  
 
