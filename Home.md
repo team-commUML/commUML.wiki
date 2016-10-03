@@ -17,6 +17,7 @@ Das Wiki des CommUML Projekts
 ### Wissen
 * [Grundlagen Webentwicklung](https://github.com/team-commUML/commUML/wiki/Grundlagen-Webentwicklung)
 * [UML JavaScript Bibliotheken](https://github.com/team-commUML/commUML/wiki/UML-JavaScript-Bibliotheken)
+* [Hazelcast - Grundlagen](https://github.com/team-commUML/commUML/wiki/Hazelcast)
 
 ### Team
 * [Team Slogan](https://github.com/team-commUML/commUML/wiki/Team-Slogan)
