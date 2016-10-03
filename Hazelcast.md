@@ -9,8 +9,8 @@ Was ist ein IMDG?
 Kurz: Über verschiedene Server verteilt werden die Daten nicht auf Festplatte, sondern nur im RAM gehalten – wodurch alles viel schneller ist. 
 ![](http://imgur.com/a/xJpSQ)
  
-Die Grafik hier veranschaulicht wie Hazelcast funktioniert. Hazelcast besteht aus vielen Nodens (mit einer primary node, dem songennanten leader) in einem Cluster. 
-Da wir mit unserem Projekt ja viele Zugriffe auf die gleiche Datenbank haben, aber hätten wir keine Hazelcast Schicht dazwischen, würden ja lese/schreibe Operationen immer blockieren oder zu Persistenzproblemen führen. Mit Hazelcast erzeugen wir eine Gruppe(Cluster), in das jeder Anwender, wenn er auf unsere URL geht, hinzugefügt wird. Innerhalb des Clusters organisiert Hazelcast sich selbst und durch diese Architektur erreichen wir schnelle Zugriffe und diese auch „parallel“. Hazelcast erweitert die Java Concurrent APIs um APIS, die für extra für Zugriffe von verschiedenen Servern/Rechnern gemacht wurden.
+Die Grafik hier veranschaulicht wie Hazelcast funktioniert. Hazelcast besteht aus vielen Nodens (mit einer primary node, dem songennanten leader) in einem Cluster.  
+Da wir mit unserem Projekt ja viele Zugriffe auf die gleiche Datenbank haben, aber hätten wir keine Hazelcast Schicht dazwischen, würden ja lese/schreibe Operationen immer blockieren oder zu Persistenzproblemen führen.   Mit Hazelcast erzeugen wir eine Gruppe(Cluster), in das jeder Anwender, wenn er auf unsere URL geht, hinzugefügt wird.   Innerhalb des Clusters organisiert Hazelcast sich selbst und durch diese Architektur erreichen wir schnelle Zugriffe und diese auch „parallel“.   Hazelcast erweitert die Java Concurrent APIs um APIS, die für extra für Zugriffe von verschiedenen Servern/Rechnern gemacht wurden.  
 Auf der [HazelcastWebsite](www.hazelcast.org) könnt ihr euch die beiden Videos(beide <5 min) ansehen, falls der Text hier nicht verständlich war.
 
 
