@@ -61,7 +61,7 @@ _zippen!) und laden die .zip-Datei in emil vor dem zugehörigen Praktikumstermin
 ###Probleme
 * Keine!
 
-###Risikien
+###Risiken
 * Aufwand falsch eingeschätzt
 * Nicht rechtzeitig fertig
 * Schlechte Kommunikation
