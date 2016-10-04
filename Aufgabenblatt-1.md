@@ -80,11 +80,6 @@ _Erstellen Sie bitte einen Statusberichts Ihres Projekts. Er sollte folgende Inf
 * _Probleme (sofern vorhanden):Teamprobleme, Planverzögerungen, sonstiges_
 * _Risiken des Projekts_
 
-_Abzugeben ist ein Dokument (pdf oder doc oder dvi oder odf oder so)._
-_Zippen Sie bitte alle Dokumente aus den Aufgaben 1-4 (nicht rar, arj oder sonstiges,_
-_zippen!) und laden die .zip-Datei in emil vor dem zugehörigen Praktikumstermin hoch._
-
-
 ##Ampel
 * Grün
 
@@ -98,7 +93,7 @@ _zippen!) und laden die .zip-Datei in emil vor dem zugehörigen Praktikumstermin
 * Top!
 
 ##Probleme
-* Keine!
+* Keine: Aufgaben des ersten Sprints erledigt
 
 ##Risiken
 * Aufwand falsch eingeschätzt
