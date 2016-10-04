@@ -7,6 +7,10 @@ Das Wiki des CommUML Projekts
 
 * [Protokoll Sitzung 3](https://github.com/team-commUML/commUML/wiki/Protokoll-Sitzung-3)
 
+* [Protokoll Sitzung 4](https://github.com/team-commUML/commUML/wiki/Protokoll-Sitzung-4)
+
+* [Protokoll Sitzung 5](https://github.com/team-commUML/commUML/wiki/Protokoll-Sitzung-5)
+
 ### Aufgabenblätter
 * [Aufgabenblatt 1](https://github.com/team-commUML/commUML/wiki/Aufgabenblatt-1)
 
