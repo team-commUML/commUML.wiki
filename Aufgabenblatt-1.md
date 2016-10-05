@@ -6,6 +6,7 @@ verteilt wird. Abzugeben ist die Liste!_
 * Alena Störmer | 01578/6881987 | alena.stoermer@haw-hamburg.de | Qualitätsbeauftragte
 * Carolin Dohmen | 01785803011 | carolin.dohmen@haw-hamburg.de | Technisches Design (Softwarearchitektur)
 * Lukas Reinkemeier | 01578/4515112 | lukas.reinkemeier@haw-hamburg.de | Fachliches Design
+* Falco Winkler | 0152/57690878 | falco.winkler@haw-hamburg.de | Projektleiter
 
 # Aufgabe 2
 _Erstellen Sie einen Projektplan. Was muss noch gemacht werden, wer macht es bis
