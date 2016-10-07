@@ -4,9 +4,11 @@ die alle relevanten Informationen enthält und an jedes Teammitglied (und an mic
 verteilt wird. Abzugeben ist die Liste!_
 
 * Alena Störmer | 01578/6881987 | alena.stoermer@haw-hamburg.de | Qualitätsbeauftragte
-* Carolin Dohmen | 01785803011 | carolin.dohmen@haw-hamburg.de | Technisches Design (Softwarearchitektur)
+* Carolin Dohmen | 0178/5803011 | carolin.dohmen@haw-hamburg.de | Technisches Design (Softwarearchitektur)
 * Lukas Reinkemeier | 01578/4515112 | lukas.reinkemeier@haw-hamburg.de | Fachliches Design
 * Falco Winkler | 0152/57690878 | falco.winkler@haw-hamburg.de | Projektleiter
+* Florian Nehmer | 01515/8417565 | florian.nehmer@haw-hamburg.de | Infrastrukturbeauftragter
+* Philipp Goemann | 01511/2149561 | philipp.goemann@haw-hamburg.de | Testleiter
 
 # Aufgabe 2
 _Erstellen Sie einen Projektplan. Was muss noch gemacht werden, wer macht es bis
@@ -58,13 +60,17 @@ Professor Zukunft (Rolle kann im Verlauf auch an jemand anderes gehen)
 * Qualitätsbeauftragte: Alena Störmer: Der Qualitätsbeauftragte ist verantwortlich für die Durchführung der verschiedenen Maßnahmen zur Qualitätssicherung. Umfang und Art dieser Maßnahmen werden zu Anfang im Team abgestimmt. Dies sind üblicherweise Reviews aller wichtigen Projektdokumente (z.B. Lastenheft, Entwurfsdokumente, Sourcecode) sowie verschiedene Teststufen (Entwicklertest, Integrationstest, Systemtest). Zur Durchführung dieser Maßnahmen gehört zwingend die Vorbereitung und nachvollziehbare Dokumentation der Ergebnisse. Sämtliche Q-Aktivitäten sind im Projektplan vorzusehen und deren gewissenhafte Ausführung zu überwachen. In unserem Projekt orientieren wir uns für die Aufgabenverteilung an dieser Definition. [Quelle](https://wiki.rz.hochschule-trier.de/index.php/Durchführung_eines_Softwareprojekts#Qualit.C3.A4tsbeauftragter)
 
 * Softwarearchitekt (Technisches Design): Carolin Dohmen: Ein Softwarearchitekt entwirft den Aufbau von Softwaresystemen und trifft grundlegende Entscheidungen über das Zusammenspiel ihrer diversen Komponenten.
-Ein Softwarearchitekt betrachtet das Softwaresystem von einer abstrakteren Ebene als ein Programmierer, welcher mit der Implementation des vom Architekten erstellten Entwurfs betraut ist. Je nach Team können die Rollen des Softwarearchitekten und des Programmierers von verschiedenen oder auch von denselben Personen wahrgenommen werden. In unserem Projekt orientieren wir uns für die Aufgabenverteilung an dieser Definition. [Quelle](https://de.wikipedia.org/wiki/Softwarearchitekt)
+Ein Softwarearchitekt betrachtet das Softwaresystem von einer abstrakteren Ebene als ein Programmierer, welcher mit der Implementation des vom Architekten erstellten Entwurfs betraut ist. Je nach Team können die Rollen des Softwarearchitekten und des Programmierers von verschiedenen oder auch von denselben Personen wahrgenommen werden. In unserem Projekt orientieren wir uns für die Aufgabenverteilung an dieser Definition, wobei das technische Design sich hier auf die technische Architektur bezieht. [Quelle](https://de.wikipedia.org/wiki/Softwarearchitekt)
 
-* Fachliches Design: Lukas Reinkemeier: 
+* Softwarearchitekt (Fachliches Design): Lukas Reinkemeier: Ein Softwarearchitekt entwirft den Aufbau von Softwaresystemen und trifft grundlegende Entscheidungen über das Zusammenspiel ihrer diversen Komponenten.
+Ein Softwarearchitekt betrachtet das Softwaresystem von einer abstrakteren Ebene als ein Programmierer, welcher mit der Implementation des vom Architekten erstellten Entwurfs betraut ist. Je nach Team können die Rollen des Softwarearchitekten und des Programmierers von verschiedenen oder auch von denselben Personen wahrgenommen werden. In unserem Projekt orientieren wir uns für die Aufgabenverteilung an dieser Definition, wobei das fachliche Design sich hier auf die Funktionalität der Software bezieht. [Quelle](https://de.wikipedia.org/wiki/Softwarearchitekt)
 
-* Projektleiter: Falco Winkler:
+* Projektleiter: Falco Winkler: Der Projektleiter ist für die operative Planung und Steuerung des Projektes verantwortlich. Er ist in diesem Zusammenhang für das Erreichen von Sach- und Terminzielen im Rahmen des Projekts zuständig. Im Bereich der Planung legt er Ziele sowie benötigte Ressourcen für deren Erreichung fest.
+Weil es sich hier um eine hierarchiefreie Projektgruppe handelt sind alle Gruppenmitglieder gleichberechtigt, sie tragen gemeinsam die Verantwortung für das Projektergebnis. Dem Projektleiter kommt hier die Rolle eines Moderators, oft auch die des Initiators zu. Eine der Hauptaufgaben des Projektleiters ist außerdem der Umgang mit den Gruppenmitgliedern. [Quelle](https://de.wikipedia.org/wiki/Projektleiter)
 
-* Infrastrukturbeauftragter: Florian Nehmer:
+* Infrastrukturbeauftragter: Florian Nehmer: Überwachung und Zusammenfügen der Einzelteile des Projekts
+
+* Testleiter : Philipp Goemann: Beaufsichtigung der Implementierung und Durchführung der Tests
 
 
 # Aufgabe 3
