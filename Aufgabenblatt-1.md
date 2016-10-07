@@ -87,14 +87,16 @@ _Erstellen Sie bitte einen Statusberichts Ihres Projekts. Er sollte folgende Inf
 * _Probleme (sofern vorhanden):Teamprobleme, Planverzögerungen, sonstiges_
 * _Risiken des Projekts_
 
+##SEP2, "CommUML", 07.10.2016, Ver. 0.1.0 
+
 ##Ampel
 * Grün
 
 ##Auslieferungsgegenstände
-* Quelltext
-* URL
-* Anleitung
-* Dokumentation
+* Quelltext (Begonnen)
+* URL (Nicht begonnen)
+* Anleitung (Nicht begonnen)
+* Dokumentation (Begonnen)
 
 ##Qualitätsdarstellung
 * Top!
