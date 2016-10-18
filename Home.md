@@ -1,6 +1,6 @@
 Das Wiki des CommUML Projekts
 
-### Protokolle
+### Protokolle Sitzungen
 * [Protokoll Sitzung 1](https://github.com/team-commUML/commUML/wiki/Protokoll-Sitzung-1)
 
 * [Protokoll Sitzung 2](https://github.com/team-commUML/commUML/wiki/Protokoll-Sitzung-2)
@@ -10,6 +10,8 @@ Das Wiki des CommUML Projekts
 * [Protokoll Sitzung 4](https://github.com/team-commUML/commUML/wiki/Protokoll-Sitzung-4)
 
 * [Protokoll Sitzung 5](https://github.com/team-commUML/commUML/wiki/Protokoll-Sitzung-5)
+
+* [Protokoll Sitzung 6](https://github.com/team-commUML/commUML/wiki/Protokoll-Sitzung-6)
 
 ### Aufgabenblätter
 * [Aufgabenblatt 1](https://github.com/team-commUML/commUML/wiki/Aufgabenblatt-1)
