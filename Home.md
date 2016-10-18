@@ -13,6 +13,9 @@ Das Wiki des CommUML Projekts
 
 * [Protokoll Sitzung 6](https://github.com/team-commUML/commUML/wiki/Protokoll-Sitzung-6)
 
+###Protokolle Praktika
+* XXX
+
 ### Aufgabenblätter
 * [Aufgabenblatt 1](https://github.com/team-commUML/commUML/wiki/Aufgabenblatt-1)
 
