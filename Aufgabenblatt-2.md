@@ -14,3 +14,25 @@ _Abzugeben ist ein Dokument (pdf oder doc oder dvi oder odf oder so).
 Bitte erstellen sie strukturierte und übersichtliche Dokumente!
 Zippen Sie bitte alle Dokumente (nicht rar, arj oder sonstiges, zippen!) und laden die .zipDatei
 in emil vor dem zugehörigen Praktikumstermin hoch._
+
+##SEP2, "CommUML", 07.10.2016, Ver. 0.1.0 
+
+##Ampel
+* Grün
+
+##Auslieferungsgegenstände
+* Quelltext (Begonnen)
+* URL (Nicht begonnen)
+* Anleitung (Nicht begonnen)
+* Dokumentation (Begonnen)
+
+##Qualitätsdarstellung
+* Top!
+
+##Probleme
+* Keine: Aufgaben des ersten Sprints erledigt
+
+##Risiken
+* Aufwand falsch eingeschätzt
+* Nicht rechtzeitig fertig
+* Schlechte Kommunikation
