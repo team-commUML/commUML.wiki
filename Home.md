@@ -14,7 +14,7 @@ Das Wiki des CommUML Projekts
 * [Protokoll Sitzung 6](https://github.com/team-commUML/commUML/wiki/Protokoll-Sitzung-6)
 
 ###Protokolle Praktika
-* XXX
+* [Protokoll Praktikum 1](https://owncloud.informatik.haw-hamburg.de/index.php/apps/files/?dir=%2FSE%20Projekt%2FPraktika)
 
 ### Aufgabenblätter
 * [Aufgabenblatt 1](https://github.com/team-commUML/commUML/wiki/Aufgabenblatt-1)
