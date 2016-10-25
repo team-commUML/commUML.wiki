@@ -1,0 +1,6 @@
+- Quelltest der Anwendung inklusive Anleitung zum Kompilieren und ausführen des Codes
+- Test - Suite als Teil der Codebase inklusive Anleitung zum Durchführen der Tests & Testergebnisse
+- Ressourcen, wie z.B. Icons etc.
+- Server - URL, mit lauffähiger Version auf dem Server, inklusive Deployment Guide und Zugangsdaten für den Server
+- Anleitung zur Nutzung der Software, mit Beschreibung aller Funktionalitäten
+- Troubleshooting Guide, Bug Reports (falls vorhanden), Kontaktdaten zum Einreichen von Bug Reports und Feature requests (Support)
