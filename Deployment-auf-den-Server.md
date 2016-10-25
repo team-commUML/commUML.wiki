@@ -26,11 +26,11 @@ Um das projekt auf den Server zu deployen tut ihr folgendes:
 -Fertig :)
 
 Wichtig ist, dass die Einträge 
-  ` <dependency>
+  <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-tomcat</artifactId>
             <scope>provided</scope>
-   </dependency>`
+   </dependency>
         
 und `<packaging>war</packaging>`
 
