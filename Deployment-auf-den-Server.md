@@ -33,5 +33,5 @@ Wichtig ist, dass die Einträge
    </dependency>
         
 und `<packaging>war</packaging>`
-
+in der pom.xml
 unangetastet bleiben.
