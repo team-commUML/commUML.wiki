@@ -22,13 +22,15 @@ in emil vor dem zugehörigen Praktikumstermin hoch._
 * Grün
 
 ##Auslieferungsgegenstände
-* Quelltext (Begonnen)
-* URL (Nicht begonnen)
-* Anleitung (Nicht begonnen)
-* Dokumentation (Begonnen)
+- Quelltext der Anwendung inklusive Anleitung zum Kompilieren und ausführen des Codes (Begonnen)
+- Test - Suite als Teil der Codebase inklusive Anleitung zum Durchführen der Tests & Testergebnisse (Begonnen)
+- Ressourcen, wie z.B. Icons etc. (Begonnen)
+- Server - URL, mit lauffähiger Version auf dem Server, inklusive Deployment Guide und Zugangsdaten für den Server (Begonnen)
+- Anleitung zur Nutzung der Software, mit Beschreibung aller Funktionalitäten (Nicht begonnen)
+- Troubleshooting Guide, Bug Reports (falls vorhanden), Kontaktdaten zum Einreichen von Bug Reports und Feature requests (Support) (Nicht begonnen)
 
 ##Qualitätsdarstellung
-* Top!
+* Die derzeitige Qualität unseres Produkts entspricht unseren eigenen hohen Maßstäben an funktionale und nicht-funktionale Eigenschaften unserer Software. Dabei legen wir bei den funktionalen Eigenschaften besonderen Wert auf Wartbarkeit und Erweiterbarkeit; bei den nicht-funktionalen Eigenschaften stehen für uns Zuverlässigkeit, Benutzbarkeit und Effizienz im Vordergrund. Auf diese Anforderungen achten wir seit Beginn des Projekts. Da wir in jedem Schritt unsere eigenen Anforderungen überprüfen, erwarten wir, dass das unser fertiges Produkt all diese Punkte erfüllen kann.
 
 ##Probleme
 * Keine: Aufgaben des ersten Sprints erledigt
