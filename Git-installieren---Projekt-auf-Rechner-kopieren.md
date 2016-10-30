@@ -1,7 +1,7 @@
 # Git installieren
 
 ![](https://picload.org/image/rdccwipc/gitdownload.png)
-Auf der Seite git-scm.com/downloads kann für das gewünschte OS die passende Git-Variante heruntergeladen werden.
+[Auf dieser Seite](https://git-scm.com/downloads) kann für das gewünschte OS die passende Git-Variante heruntergeladen werden.
 
 ## Projekt auf Rechner kopieren
 
