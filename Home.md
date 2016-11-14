@@ -21,6 +21,7 @@ Das Wiki des CommUML Projekts
 ### Aufgabenblätter
 * [Aufgabenblatt 1](https://github.com/team-commUML/commUML/wiki/Aufgabenblatt-1)
 * [Aufgabenblatt 2](https://github.com/team-commUML/commUML/wiki/Aufgabenblatt-2)
+* [Aufgabenblatt 2](https://github.com/team-commUML/commUML/wiki/Aufgabenblatt-3)
 
 ### Arbeitsabläufe
 * [Git und genereller Arbeitsablauf](https://github.com/team-commUML/commUML/wiki/Git-und-genereller-Arbeitsablauf)
@@ -30,6 +31,9 @@ Das Wiki des CommUML Projekts
 * [Grundlagen Webentwicklung](https://github.com/team-commUML/commUML/wiki/Grundlagen-Webentwicklung)
 * [UML JavaScript Bibliotheken](https://github.com/team-commUML/commUML/wiki/UML-JavaScript-Bibliotheken)
 * [Hazelcast - Grundlagen](https://github.com/team-commUML/commUML/wiki/Hazelcast)
+* [Auslieferungsgegenstände](https://github.com/team-commUML/commUML/wiki/Auslieferungsgegenstände)
+* [Deployment auf dem Server](https://github.com/team-commUML/commUML/wiki/Deployment-auf-den-Server)
+* [Git installieren/Projekte kopieren](https://github.com/team-commUML/commUML/wiki/Git-installieren---Projekt-auf-Rechner-kopieren)
 
 ### Team
 * [Team Slogan](https://github.com/team-commUML/commUML/wiki/Team-Slogan)
