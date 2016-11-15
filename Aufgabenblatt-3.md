@@ -25,7 +25,7 @@ Die derzeitige Qualität unseres Produkts entspricht unseren eigenen hohen Maßs
 * Prognostizierte Qualität am Projektende
 
 ###Probleme
-* Keine: Aufgaben des ersten Sprints erledigt
+* Kurzzeitige Verzögerung dadurch, dass einige Aufgaben mehr Zeit erforderten als erwartet, dies konnte aber zum Ende des Sprints wieder aufgeholt werden
 
 ###Risiken
 * Aufwand falsch eingeschätzt
