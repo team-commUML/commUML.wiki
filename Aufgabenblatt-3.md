@@ -28,9 +28,7 @@ Die derzeitige Qualität unseres Produkts entspricht unseren eigenen hohen Maßs
 * Kurzzeitige Verzögerung dadurch, dass einige Aufgaben mehr Zeit erforderten als erwartet, dies konnte aber zum Ende des Sprints wieder aufgeholt werden
 
 ###Risiken
-* Aufwand falsch eingeschätzt
-* Nicht rechtzeitig fertig
-* Schlechte Kommunikation
+Siehe Dokument "Risikobetrachtung"
 
 ###Projektplan
 * Unser Vorgehensmodell ist Scrum als Standardmodell mit der Abwandlung, dass unsere Daily Scrums stattdessen wöchentlich stattfinden, und dafür zu jedem Zeitpunkt Probleme über Slack und Trello kommuniziert werden. Dies hat den Grund, dass wir nicht Vollzeit an der Aufgabenstellung arbeiten, wie sonst bei Scrum üblich.
