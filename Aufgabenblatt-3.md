@@ -57,10 +57,11 @@ Professor Zukunft (Rolle kann im Verlauf auch an jemand anderes gehen)
 * Datenverwaltung auf dem Server (Lukas Reinkemeier) _(Erledigt)_
 
 ####3. Sprint: 02.11.2016 - 22.11.2016
-* Speicherung, Hochladen von Dateien (Falco Winkler) _(Begonnen)_
-* Synchronisation (Florian Nehmer, Carolin Dohmen) _(Erledigt)_
-* Tests verfeinern (Philipp Goemann, Alena Störmer) _(Begonnen)_
-* Dokumentation (Lukas Reinkemeier) _(Begonnen)_
+* Speicherung, Hochladen von Dateien (Carolin Dohmen) _(Begonnen)_
+* Klassen im Diagramm bearbeitbar machen (Lukas Reinkemeier) _(Erledigt)_
+* Synchronisation (Falco Winkler) _(Erledigt)_
+* Tests verfeinern (Florian Nehmer, Alena Störmer) _(Begonnen)_
+* Dokumentation (Philipp Goemann) _(Begonnen)_
 
 ####4. Sprint 23.11.2016 - 13.12.2016
 * Content Pflege (Lukas Reinkemeier, Florian Nehmer) _(Nicht begonnen)_
