@@ -40,32 +40,32 @@ Professor Zukunft (Rolle kann im Verlauf auch an jemand anderes gehen)
 * 3-wöchige Sprints, jeweils zwischen den Praktikumsterminen:
 
 ####1. Sprint: Semesterstart - 11.10.2016
-* Server konfigurieren (Florian Nehmer)
-* Grober Front-End Rahmen: Wie funktioniert das Zeichnen; Framework/Bibliotheken (Alena Störmer)
-* Git Benutzung für alle klären (Falco Winkler)
-* Wie werden Daten in einer Session gehalten? (mittels Hazelcast?) (Philipp Goemann) 
-* Spring als Framework (Carolin Dohmen)
-* Klassendiagramme erstellen können (Falco Winkler)
-* UML-Entitäten festlegen (Lukas Reinkemeier)
-* Ziel: Alles ist so eingerichtet, dass wir damit weiterarbeiten können
+* Server konfigurieren (Florian Nehmer) _(Erledigt)_
+* Grober Front-End Rahmen: Wie funktioniert das Zeichnen; Framework/Bibliotheken (Alena Störmer) _(Erledigt)_
+* Git Benutzung für alle klären (Falco Winkler) _(Erledigt)_
+* Wie werden Daten in einer Session gehalten? (mittels Hazelcast?) (Philipp Goemann) _(Erledigt)_
+* Spring als Framework (Carolin Dohmen) _(Erledigt)_
+* Klassendiagramme erstellen können (Falco Winkler) _(Erledigt)_
+* UML-Entitäten festlegen (Lukas Reinkemeier) _(Erledigt)_
+* Ziel: Alles ist so eingerichtet, dass wir damit weiterarbeiten können _(Erreicht)_
 
 ####2. Sprint: 12.10.2016 - 01.11.2016
-* Build-and-Deploy-Tool auswählen (Florian Nehmer)
-* Menüs darstellen (Carolin Dohmen)
-* Darstellungslogik entwickeln (Falco Winkler, Alena Störmer)
-* Testumgebung entwickeln (Philipp Goemann)
-* Datenverwaltung auf dem Server (Lukas Reinkemeier)
+* Build-and-Deploy-Tool auswählen (Florian Nehmer) _(Erledigt)_
+* Menüs darstellen (Carolin Dohmen) _(Erledigt)_
+* Darstellungslogik entwickeln (Falco Winkler, Alena Störmer) _(Erledigt)_
+* Testumgebung entwickeln (Philipp Goemann) _(Erledigt)_
+* Datenverwaltung auf dem Server (Lukas Reinkemeier) _(Erledigt)_
 
 ####3. Sprint: 02.11.2016 - 22.11.2016
-* Speicherung, Hochladen von Dateien (Falco Winkler)
-* Synchronisation (Florian Nehmer, Carolin Dohmen)
-* Tests verfeinern (Philipp Goemann, Alena Störmer)
-* Dokumentation (Lukas Reinkemeier)
+* Speicherung, Hochladen von Dateien (Falco Winkler) _(Begonnen)_
+* Synchronisation (Florian Nehmer, Carolin Dohmen) _(Erledigt)_
+* Tests verfeinern (Philipp Goemann, Alena Störmer) _(Begonnen)_
+* Dokumentation (Lukas Reinkemeier) _(Begonnen)_
 
 ####4. Sprint 23.11.2016 - 13.12.2016
-* Content Pflege (Lukas Reinkemeier, Florian Nehmer)
-* Bugfixing (Alena Störmer, Carolin Dohmen)
-* Testing (Philipp Goemann, Falco Winkler)
+* Content Pflege (Lukas Reinkemeier, Florian Nehmer) _(Nicht begonnen)_
+* Bugfixing (Alena Störmer, Carolin Dohmen) _(Nicht begonnen)_
+* Testing (Philipp Goemann, Falco Winkler) _(Nicht begonnen)_
 
 
 #Aufgabe 10:
