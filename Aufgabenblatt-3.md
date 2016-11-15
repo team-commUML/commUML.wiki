@@ -4,7 +4,7 @@ Aufgabe 6 umfassen. Bei der Qualität bräuchte ich mehr Informationen über ihr
 projektspezifische Qualitätsdefinition, geplante Maßnahmen, den Stand der Umsetzung
 der Maßnahmen und die prognostizierte Qualität am Projektende._
 
-###SEP2, "CommUML", 07.10.2016, Ver. 0.1.2 
+###SEP2, "CommUML", 21.11.2016, Ver. 0.1.2 
 
 ###Ampel
 * Grün
