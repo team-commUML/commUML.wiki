@@ -20,31 +20,41 @@ der Maßnahmen und die prognostizierte Qualität am Projektende._
 ###Qualitätsdarstellung
 Die derzeitige Qualität unseres Produkts entspricht unseren eigenen hohen Maßstäben an funktionale und nicht-funktionale Eigenschaften unserer Software. Dabei legen wir bei den funktionalen Eigenschaften besonderen Wert auf Wartbarkeit und Erweiterbarkeit; bei den nicht-funktionalen Eigenschaften stehen für uns Zuverlässigkeit, Benutzbarkeit und Effizienz im Vordergrund. Auf diese Anforderungen achten wir seit Beginn des Projekts. Da wir in jedem Schritt unsere eigenen Anforderungen überprüfen, erwarten wir, dass das unser fertiges Produkt all diese Punkte erfüllen kann.
 
-Projektspezifische Qualitätsdefinition
-* Nicht-funktionale Eigenschaften
- * Codequalität: Funktionalität, Lesbarkeit, Wartbarkeit, Erweiterbarkeit durch: 
-    * Einhaltung von Architektur- und Stilkonventionen
-    * Ausführliche Kommentierung
-    * Auswahl geeigneter Bibliotheken/Frameworks
-    * Kohäsion, Kopplung
-    * Code Reviews
-    * Testing
- * Effizienz
- * Erweiterbarkeit:
- * Sicherheit
+**Projektspezifische Qualitätsdefinition**
+Nicht-funktionale Eigenschaften
+* Codequalität: Funktionalität, Lesbarkeit, Wartbarkeit, Erweiterbarkeit durch: 
+ * Einhaltung von Architektur- und Stilkonventionen
+ * Ausführliche Kommentierung
+ * Verwendung geeigneter Bibliotheken/Frameworks
+ * Kohäsion, Kopplung
+ * Code Reviews
+ * Testing
+* Sicherheit
+ * Standard Sicherheits-Best-Practices (Input Überprüfung, Sicherheitsstandards auf Codeebene)
 
-* Funktionale Eigenschaften
- * Erfüllung der geforderten Funktionalität 
-   * UML-Tool, 
- * Benutzbarkeit
-   * Ausführliche Dokumentation/Anleitung durch Guides (siehe Auslieferungsgegenstände)
+Funktionale Eigenschaften
+* Erfüllung der geforderten Funktionalität 
+ * Ein einfach zu bedienendes, leichtgewichtiges Multiuser-UML-Tool für Klassendiagramme
+* Benutzbarkeit
+ * Ausführliche Dokumentation/Anleitung durch Guides (siehe Auslieferungsgegenstände)
+ * Einsteigerfreundlichkeit durch klare, übersichtliche Benutzeroberfläche
+* Effizienz
+ * Latenzzeiten unter 50ms (Schätzwert)
+ * Ladezeiten für hochgeladene Diagramme: 2s (Schätzwert)
+ * Dauer der Konviertierung eines Diagramms in eine downloadbare Datei: 2s (Schätzwert)
+* Erweiterbarkeit
+ * Mittels geringfügiger Änderungen lassen sich weitere Funktionalitäten für UML-Diagramme hinzufügen
+  
 
+**Geplante Maßnahmen**
+Die geplanten Maßnahmen ergeben sich aus unserer Qualitätsdefinition: Wir beachten und überprüfen in jedem Schritt der Implementierung unsere eigenen Anforderungen, damit jeder Teil des Produkts die Qualitätsstandards einhält.
 
-Geplante Maßnahmen
+**Stand der Umsetzung der Maßnahmen**
+Zu diesem Zeitpunkt sind einige der Funktionalitäten noch nicht implementiert, deshalb sind z.B. die Latenzzeiten für den Up- und Download der Diagramme als Dateien nur Schätzwerte. Inwiefern wir diese Werte einhalten können, lässt sich noch nicht mit Sicherheit sagen.
+Für alle bereits implementierten Teile des Produkts haben wir uns an unserer Qualitätsdefinition orientiert und sie eingehalten. 
 
-Stand der Umsetzung der Maßnahmen
-
-Prognostizierte Qualität am Projektende
+**Prognostizierte Qualität am Projektende**
+Unser Ziel ist es, all diese Qualitätsstandards zu erreichen, um ein hochqualitatives Endprodukt ausliefern zu können.
 
 ###Probleme
 * Kurzzeitige Verzögerung dadurch, dass einige Aufgaben mehr Zeit erforderten als erwartet, dies konnte aber zum Ende des Sprints wieder aufgeholt werden
