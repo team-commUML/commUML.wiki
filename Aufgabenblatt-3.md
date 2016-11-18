@@ -46,13 +46,16 @@ Funktionale Eigenschaften
   
 
 **Geplante Maßnahmen**
+
 Die geplanten Maßnahmen ergeben sich aus unserer Qualitätsdefinition: Wir beachten und überprüfen in jedem Schritt der Implementierung unsere eigenen Anforderungen, damit jeder Teil des Produkts die Qualitätsstandards einhält.
 
 **Stand der Umsetzung der Maßnahmen**
+
 Zu diesem Zeitpunkt sind einige der Funktionalitäten noch nicht implementiert, deshalb sind z.B. die Latenzzeiten für den Up- und Download der Diagramme als Dateien nur Schätzwerte. Inwiefern wir diese Werte einhalten können, lässt sich noch nicht mit Sicherheit sagen.
 Für alle bereits implementierten Teile des Produkts haben wir uns an unserer Qualitätsdefinition orientiert und sie eingehalten. 
 
 **Prognostizierte Qualität am Projektende**
+
 Unser Ziel ist es, all diese Qualitätsstandards zu erreichen, um ein hochqualitatives Endprodukt ausliefern zu können.
 
 ###Probleme
