@@ -41,7 +41,7 @@ Funktionale Eigenschaften
 * Effizienz
  * Latenzzeiten unter 50ms (Schätzwert)
  * Ladezeiten für hochgeladene Diagramme: 2s (Schätzwert)
- * Dauer der Konviertierung eines Diagramms in eine downloadbare Datei: 2s (Schätzwert)
+ * Dauer der Konvertierung eines Diagramms in eine downloadbare Datei: 2s (Schätzwert)
 * Erweiterbarkeit
  * Mittels geringfügiger Änderungen lassen sich weitere Funktionalitäten für UML-Diagramme hinzufügen
   
