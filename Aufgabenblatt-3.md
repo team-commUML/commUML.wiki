@@ -18,9 +18,8 @@ der Maßnahmen und die prognostizierte Qualität am Projektende._
 - Troubleshooting Guide, Bug Reports (falls vorhanden), Kontaktdaten zum Einreichen von Bug Reports und Feature requests (Support) (Nicht begonnen)
 
 ###Qualitätsdarstellung
-Die derzeitige Qualität unseres Produkts entspricht unseren eigenen hohen Maßstäben an funktionale und nicht-funktionale Eigenschaften unserer Software. Dabei legen wir bei den funktionalen Eigenschaften besonderen Wert auf Wartbarkeit und Erweiterbarkeit; bei den nicht-funktionalen Eigenschaften stehen für uns Zuverlässigkeit, Benutzbarkeit und Effizienz im Vordergrund. Auf diese Anforderungen achten wir seit Beginn des Projekts. Da wir in jedem Schritt unsere eigenen Anforderungen überprüfen, erwarten wir, dass das unser fertiges Produkt all diese Punkte erfüllen kann.
-
 **Projektspezifische Qualitätsdefinition**
+
 Nicht-funktionale Eigenschaften
 * Codequalität: Funktionalität, Lesbarkeit, Wartbarkeit, Erweiterbarkeit durch: 
  * Einhaltung von Architektur- und Stilkonventionen
@@ -35,7 +34,7 @@ Nicht-funktionale Eigenschaften
 Funktionale Eigenschaften
 * Erfüllung der geforderten Funktionalität 
  * Ein einfach zu bedienendes, leichtgewichtiges Multiuser-UML-Tool für Klassendiagramme
-* Benutzbarkeit
+* Benutzbarkeit, Wartbarkeit
  * Ausführliche Dokumentation/Anleitung durch Guides (siehe Auslieferungsgegenstände)
  * Einsteigerfreundlichkeit durch klare, übersichtliche Benutzeroberfläche
 * Effizienz
