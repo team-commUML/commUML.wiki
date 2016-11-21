@@ -101,8 +101,8 @@ Professor Zukunft (Rolle kann im Verlauf auch an jemand anderes gehen)
 
 ####4. Sprint 23.11.2016 - 13.12.2016
 * Content Pflege (Lukas Reinkemeier, Florian Nehmer) _(Nicht begonnen)_
-* Bugfixing (Alena Störmer, Carolin Dohmen) _(Nicht begonnen)_
-* Testing (Philipp Goemann, Falco Winkler) _(Nicht begonnen)_
+* Bugfixing (Alena Störmer, Carolin Dohmen) _(Begonnen)_
+* Testing (Philipp Goemann, Falco Winkler) _(Begonnen)_
 
 
 #Aufgabe 10:
