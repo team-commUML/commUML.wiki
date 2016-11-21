@@ -96,7 +96,7 @@ Professor Zukunft (Rolle kann im Verlauf auch an jemand anderes gehen)
 * Speicherung, Hochladen von Dateien (Carolin Dohmen) _(Begonnen)_
 * Klassen im Diagramm bearbeitbar machen (Lukas Reinkemeier) _(Erledigt)_
 * Synchronisation (Falco Winkler) _(Erledigt)_
-* Tests verfeinern (Florian Nehmer, Alena Störmer) _(Begonnen)_
+* Tests verfeinern (Florian Nehmer, Alena Störmer) _(Erledigt)_
 * Dokumentation (Philipp Goemann) _(Begonnen)_
 
 ####4. Sprint 23.11.2016 - 13.12.2016
