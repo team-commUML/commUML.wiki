@@ -56,7 +56,7 @@ Für alle bereits implementierten Teile des Produkts haben wir uns an unserer Qu
 
 **Prognostizierte Qualität am Projektende**
 
-Unser Ziel ist es, all diese Qualitätsstandards zu erreichen, um ein hochqualitatives Endprodukt ausliefern zu können.
+Unser Ziel ist es, all diese Qualitätsstandards zu erreichen. Gelingt uns dies, rechnen wir damit, ein hochqualitatives Endprodukt ausliefern zu können.
 
 ###Probleme
 * Kurzzeitige Verzögerung dadurch, dass einige Aufgaben mehr Zeit erforderten als erwartet, dies konnte aber zum Ende des Sprints wieder aufgeholt werden
