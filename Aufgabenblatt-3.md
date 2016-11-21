@@ -10,12 +10,12 @@ der Maßnahmen und die prognostizierte Qualität am Projektende._
 * Grün
 
 ###Auslieferungsgegenstände
-- Quelltext der Anwendung inklusive Anleitung zum Kompilieren und ausführen des Codes (Begonnen)
-- Test - Suite als Teil der Codebase inklusive Anleitung zum Durchführen der Tests & Testergebnisse (Begonnen)
-- Ressourcen, wie z.B. Icons etc. (Begonnen)
-- Server - URL, mit lauffähiger Version auf dem Server, inklusive Deployment Guide und Zugangsdaten für den Server (Begonnen)
-- Anleitung zur Nutzung der Software, mit Beschreibung aller Funktionalitäten (Nicht begonnen)
-- Troubleshooting Guide, Bug Reports (falls vorhanden), Kontaktdaten zum Einreichen von Bug Reports und Feature requests (Support) (Nicht begonnen)
+- Quelltext der Anwendung inklusive Anleitung zum Kompilieren und ausführen des Codes _(Begonnen)_
+- Test - Suite als Teil der Codebase inklusive Anleitung zum Durchführen der Tests & Testergebnisse _(Begonnen)_
+- Ressourcen, wie z.B. Icons etc. _(Begonnen)_
+- Server - URL, mit lauffähiger Version auf dem Server, inklusive Deployment Guide und Zugangsdaten für den Server _(Begonnen)_
+- Anleitung zur Nutzung der Software, mit Beschreibung aller Funktionalitäten _(Begonnen)_
+- Troubleshooting Guide, Bug Reports (falls vorhanden), Kontaktdaten zum Einreichen von Bug Reports und Feature requests (Support) _(Begonnen)_
 
 ###Qualitätsdarstellung
 **Projektspezifische Qualitätsdefinition**
