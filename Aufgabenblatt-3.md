@@ -30,6 +30,13 @@ Nicht-funktionale Eigenschaften
  * Testing
 * Sicherheit
  * Standard Sicherheits-Best-Practices (Input Überprüfung, Sicherheitsstandards auf Codeebene)
+* Effizienz
+ * Latenzzeiten unter 50ms (Schätzwert)
+ * Ladezeiten für hochgeladene Diagramme: 2s (Schätzwert)
+ * Dauer der Konvertierung eines Diagramms in eine downloadbare Datei: 2s (Schätzwert)
+* Erweiterbarkeit
+ * Mittels geringfügiger Änderungen lassen sich weitere Funktionalitäten für UML-Diagramme hinzufügen
+
 
 Funktionale Eigenschaften
 * Erfüllung der geforderten Funktionalität 
@@ -37,12 +44,6 @@ Funktionale Eigenschaften
 * Benutzbarkeit, Wartbarkeit
  * Ausführliche Dokumentation/Anleitung durch Guides (siehe Auslieferungsgegenstände)
  * Einsteigerfreundlichkeit durch klare, übersichtliche Benutzeroberfläche
-* Effizienz
- * Latenzzeiten unter 50ms (Schätzwert)
- * Ladezeiten für hochgeladene Diagramme: 2s (Schätzwert)
- * Dauer der Konvertierung eines Diagramms in eine downloadbare Datei: 2s (Schätzwert)
-* Erweiterbarkeit
- * Mittels geringfügiger Änderungen lassen sich weitere Funktionalitäten für UML-Diagramme hinzufügen
   
 
 **Geplante Maßnahmen**
