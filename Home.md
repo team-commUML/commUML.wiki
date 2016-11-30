@@ -22,6 +22,7 @@ Das Wiki des CommUML Projekts
 * [Aufgabenblatt 1](https://github.com/team-commUML/commUML/wiki/Aufgabenblatt-1)
 * [Aufgabenblatt 2](https://github.com/team-commUML/commUML/wiki/Aufgabenblatt-2)
 * [Aufgabenblatt 3](https://github.com/team-commUML/commUML/wiki/Aufgabenblatt-3)
+* [Aufgabenblatt 4](https://github.com/team-commUML/commUML/wiki/Aufgabenblatt-4)
 
 ### Arbeitsabläufe
 * [Git und genereller Arbeitsablauf](https://github.com/team-commUML/commUML/wiki/Git-und-genereller-Arbeitsablauf)
