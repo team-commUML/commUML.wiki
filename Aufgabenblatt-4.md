@@ -15,6 +15,13 @@ werden und dann kurz bewertet ("Wie ist die Qualität des Produkts basierend auf
 Maßzahlen einzuschätzen?"). Geben Sie alle Dokumente inkl. Source-Code und
 lauffähigem Produkt.(apk oder jar oder ….) strukturiert ab._
 
+####Liste von abzugebenden Dingen
+* Source Code
+* Tests
+* Testdokumentation
+* Liste offener Punkte/Fehler
+* Manual
+
 
 ##Aufgabe 15:
 _Führen Sie eine Nachbetrachtung des Projekts durch. In diesem „Touch-Down“ sollen alle
